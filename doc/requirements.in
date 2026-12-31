@@ -2,10 +2,10 @@
 #      Follow the "Getting Started" guide first.
 
 sphinx
-sphinx_rtd_theme~=3.0
+sphinx_rtd_theme~=3.1
 sphinx-tabs
 sphinxcontrib-svg2pdfconverter
-pygments>=2.9,!=2.19.0
+pygments!=2.19.0,>=2.21.1
 sphinx-notfound-page
 sphinx-copybutton
 sphinx-togglebutton
@@ -14,7 +14,7 @@ sphinx-autobuild
 sphinxcontrib.programoutput
 
 # YAML validation. Used by zephyr_module.
-PyYAML>=6.0
+PyYAML>=6.0.5
 pykwalify
 
 # Used by pytest-twister-harness plugin (imported by autodoc)
